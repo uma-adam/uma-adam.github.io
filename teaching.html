@@ -1,257 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Umar Adam - Teaching</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-:root{
-    --primary:#2c5282;
-    --bg:#f7fafc;
-    --card:#ffffff;
-    --text:#1a202c;
-    --muted:#4a5568;
-    --border:#e2e8f0;
-}
-
-*{
-    box-sizing:border-box;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    margin:0;
-    font-family:'Inter', sans-serif;
-    background:var(--bg);
-    color:var(--text);
-    line-height:1.75;
-}
-
-.info2{
-    width:100%;
-    padding:18px 20px;
-    text-align:center;
-    position:sticky;
-    top:0;
-    z-index:1000;
-
-    background:rgba(255,255,255,0.95);
-    backdrop-filter:blur(10px);
-
-    border-bottom:1px solid var(--border);
-}
-
-.info2 a{
-    text-decoration:none;
-    color:var(--muted);
-    margin:0 12px;
-    font-size:15px;
-    font-weight:500;
-}
-
-.info2 a:hover{
-    color:var(--primary);
-}
-
-.spaced{
-    color:#cbd5e0;
-}
-
-#vh{
-    max-width:1000px;
-    margin:40px auto;
-    padding:50px 40px;
-    background:var(--card);
-    border:1px solid var(--border);
-    border-radius:14px;
-}
-
-h2{
-    font-size:2rem;
-    font-weight:700;
-    margin:40px 0 15px 0;
-    letter-spacing:-0.5px;
-    font-family:Georgia, serif;
-}
-
-.course-title{
-    display:inline-block;
-    margin-bottom:25px;
-    padding:8px 14px;
-    border-radius:20px;
-
-    background:#edf2f7;
-    border:1px solid var(--border);
-
-    color:var(--primary);
-    font-weight:600;
-    font-size:0.95rem;
-}
-
-.teaching-list{
-    list-style:none;
-    padding:0;
-    margin:0 0 50px 0;
-
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
-    gap:12px;
-}
-
-.teaching-list li{
-    background:#ffffff;
-    border:1px solid var(--border);
-    border-radius:10px;
-
-    transition:all 0.2s ease;
-
-    overflow:hidden;
-}
-
-.teaching-list li:hover{
-    transform:translateY(-2px);
-    border-color:var(--primary);
-}
-
-.teaching-list li a{
-    display:block;
-    padding:14px 16px;
-
-    text-decoration:none;
-    color:var(--text);
-    font-weight:500;
-}
-
-.teaching-list li a:hover{
-    color:var(--primary);
-}
-
-a{
-    color:var(--primary);
-}
-
-
-@media (max-width:900px){
-
-    #vh{
-        margin:20px;
-        padding:30px 20px;
-    }
-
-    h2{
-        font-size:1.6rem;
-    }
-}
-
-@media (max-width:600px){
-
-    .info2 a{
-        display:inline-block;
-        margin:8px 8px;
-        font-size:14px;
-    }
-
-    .spaced{
-        display:none;
-    }
-
-    .teaching-list{
-        grid-template-columns:1fr;
-    }
-
-    h2{
-        font-size:1.4rem;
-    }
-}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Umar Muhammad Adam | Teaching</title>
+  <meta name="description" content="Teaching experience at Texas Tech University, including Calculus I, College Algebra, tutoring and teaching assistantships.">
+  <link rel="canonical" href="https://uma-adam.github.io/teaching.html">
+  <link rel="stylesheet" href="academic.css">
 </head>
-
 <body>
-
-<!-- NAVIGATION -->
-<nav class="info2">
+<a class="skip" href="#vh">Skip to content</a>
+<nav aria-label="Primary">
   <a href="index.html">Home</a>
-  <span class="spaced">&bull;</span>
-
   <a href="research.html">Research</a>
-  <span class="spaced">&bull;</span>
-
-  <a href="teaching.html">Teaching</a>
-  <span class="spaced">&bull;</span>
-
-<a href="Awards.html">Honors and Awards</a>
-<span class="spaced">&bull;</span> 
-
+  <a href="teaching.html" aria-current="page">Teaching</a>
+  <a href="Awards.html">Honors and Awards</a>
   <a href="notes.html">Notes</a>
-  <span class="spaced">&bull;</span>
-
   <a href="useful_links.html">Useful Links</a>
-  <span class="spaced">&bull;</span> 
-
   <a href="personal.html">Personal</a>
-  <span class="spaced">&bull;</span>
-
-
 </nav>
-
-<!-- MAIN -->
-<main id="vh">
-
-I subscribe to <a href="https://fardila.com/" target="_blank" rel="noopener noreferrer">Federico Ardila's</a> axioms:
-
+<main id="vh" tabindex="-1">
+<h1>Teaching</h1>
+I subscribe to <a href="https://fardila.com/">Federico Ardila's</a> axioms:
+<ul>
 <li><strong>Axiom 1.</strong> Mathematical potential is equally present in different groups, irrespective of geographic, demographic, and economic boundaries.</li>
-
 <li><strong>Axiom 2.</strong> Everyone can have joyful, meaningful, and empowering mathematical experiences.</li>
-
 <li><strong>Axiom 3.</strong> Mathematics is a powerful, malleable tool that can be shaped and used differently by various communities to serve their needs.</li>
-
 <li><strong>Axiom 4.</strong> Every student deserves to be treated with dignity and respect.</li>
-
-  <h2>Fall 2026</h2>
-
-  <li><div class="course-title">Calculus I with Applications - Instructor of record</div></li>
-
-  <h2>Fall 2025 and Spring 2026</h2>
-
-  <li><div class="course-title">College Algebra - Instructor of record</div></li>
-    
- <h2>Spring 2025</h2>
+</ul>
+<h2>Fall 2026</h2>
+  <ul>
+<li><div class="course-title">Calculus I with Applications - Instructor of record</div></li>
+</ul>
+<h2>Fall 2025 and Spring 2026</h2>
+  <ul>
+<li><div class="course-title">College Algebra - Instructor of record</div></li>
+</ul>
+<h2>Spring 2025</h2>
+<ul>
 <li><div class="course-title">TTU Mathematics Tutoring Center - Tutor</div></li>
-    
-   <h2>Fall 2024</h2> 
+</ul>
+<h2>Fall 2024</h2> 
+<ul>
 <li><div class="course-title">Differential Equations - Teaching Assistant</div></li>
 <li><div class="course-title">Calculus III with Applications - Teaching Assistant</div></li>
-
-
-
-
-  <!-- SPRING 2022 -->
-
-
-
-
-  <!-- </ul>  -->
-
-  <!-- FALL 2021 -->
-
-
-
-  
+</ul>
 
 </main>
-
 </body>
 </html>
